@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1060" viewBox="0 0 1700 1060">
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555"/></marker><marker id="one" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M6,1 L6,13 M10,1 L10,13" stroke="#7A7A7A" stroke-width="1.4"/></marker><marker id="many" markerWidth="14" markerHeight="14" refX="1" refY="7" orient="auto"><path d="M13,7 L1,1 M13,7 L1,13 M13,7 L1,7" stroke="#7A7A7A" stroke-width="1.4" fill="none"/></marker></defs>
+<rect width="1700" height="1060" fill="#FFFFFF"/>
+<rect x="20" y="90" width="230" height="520" rx="10" fill="none" fill-opacity="0.18" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="32.0" y="108.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start" font-weight="700">People</text>
+<rect x="280" y="90" width="230" height="520" rx="10" fill="none" fill-opacity="0.18" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="292.0" y="108.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start" font-weight="700">Apps (one codebase)</text>
+<rect x="540" y="90" width="1140" height="860" rx="10" fill="none" fill-opacity="0.18" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="552.0" y="108.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ED7100" text-anchor="start" font-weight="700">AWS Cloud — region ca-central-1 (Canada)</text>
+<rect x="760" y="240" width="900" height="540" rx="10" fill="none" fill-opacity="0.18" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="772.0" y="258.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start" font-weight="700">VPC — 2 Availability Zones</text>
+<rect x="975" y="260" width="220" height="240" rx="10" fill="none" fill-opacity="0.18" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="987.0" y="278.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ED7100" text-anchor="start" font-weight="700">ECS Fargate (private)</text>
+<rect x="775" y="560" width="520" height="200" rx="10" fill="none" fill-opacity="0.18" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="787.0" y="578.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ED7100" text-anchor="start" font-weight="700">AWS Lambda (private)</text>
+<rect x="560" y="800" width="1100" height="130" rx="10" fill="none" fill-opacity="0.18" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="572.0" y="818.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start" font-weight="700">Security &amp; operations</text>
+<rect x="20" y="640" width="490" height="310" rx="10" fill="none" fill-opacity="0.18" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="32.0" y="658.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start" font-weight="700">Outside AWS</text>
+<text x="32.0" y="38.1" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="700">SevaSetu (merged with SevaConnect) — system on AWS</text>
+<text x="32.0" y="61.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="start">One codebase → iOS, Android, web app and Network console. One database. All data in AWS Canada (ca-central-1).</text>
+<ellipse cx="135.0" cy="170.0" rx="90.0" ry="40.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="135.0" y="173.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Volunteers &amp; teachers</text>
+<ellipse cx="135.0" cy="285.0" rx="90.0" ry="40.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="135.0" y="281.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Organizers</text>
+<text x="135.0" y="296.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(centres &amp; partner orgs)</text>
+<ellipse cx="135.0" cy="400.0" rx="90.0" ry="40.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="135.0" y="388.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Coordinators</text>
+<text x="135.0" y="403.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(national / province /</text>
+<text x="135.0" y="418.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">region / centre)</text>
+<ellipse cx="135.0" cy="515.0" rx="90.0" ry="40.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="135.0" y="518.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Platform admins</text>
+<rect x="300" y="150" width="190" height="100" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="395.0" y="181.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Mobile app</text>
+<text x="395.0" y="196.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">iOS + Android</text>
+<text x="395.0" y="211.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(App Store / Google Play,</text>
+<text x="395.0" y="226.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">built with EAS)</text>
+<rect x="300" y="300" width="190" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="395.0" y="331.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Web app</text>
+<text x="395.0" y="346.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(volunteer + organizer)</text>
+<rect x="300" y="420" width="190" height="110" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="395.0" y="456.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Network console</text>
+<text x="395.0" y="471.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(SevaConnect screens:</text>
+<text x="395.0" y="486.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">dashboard, Volunteer 360,</text>
+<text x="395.0" y="501.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">regions, teams, impact)</text>
+<rect x="570" y="150" width="160" height="60" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="650.0" y="176.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Route 53</text>
+<text x="650.0" y="191.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">DNS for &lt;domain&gt;</text>
+<rect x="770" y="150" width="150" height="60" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="845.0" y="176.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">ACM</text>
+<text x="845.0" y="191.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">TLS certificates</text>
+<rect x="570" y="300" width="160" height="80" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="650.0" y="328.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">CloudFront CDN</text>
+<text x="650.0" y="343.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">+ AWS WAF</text>
+<text x="650.0" y="358.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(one front door)</text>
+<path d="M570,470 A80.0,10 0 0 1 730,470 L730,540 A80.0,10 0 0 1 570,540 Z" fill="#D5E8D4" stroke="#82B366" stroke-width="1.5"/>
+<path d="M570,470 A80.0,10 0 0 0 730,470" fill="none" stroke="#82B366" stroke-width="1.5"/>
+<text x="650.0" y="498.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">S3 bucket</text>
+<text x="650.0" y="513.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">website build</text>
+<text x="650.0" y="528.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(static files)</text>
+<rect x="780" y="300" width="170" height="80" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="865.0" y="328.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Application Load</text>
+<text x="865.0" y="343.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Balancer</text>
+<text x="865.0" y="358.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">/api → services</text>
+<rect x="780" y="420" width="170" height="70" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="865.0" y="443.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">NAT Gateway</text>
+<text x="865.0" y="458.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">outbound only (Expo,</text>
+<text x="865.0" y="473.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Google, Apple)</text>
+<rect x="990" y="290" width="190" height="90" rx="12" fill="#FFF2CC" stroke="#D6B656" stroke-width="1.3"/>
+<text x="1085.0" y="316.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Auth service</text>
+<text x="1085.0" y="331.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(open-source Supabase</text>
+<text x="1085.0" y="346.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Auth): email, Google,</text>
+<text x="1085.0" y="361.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Apple, JWT sessions</text>
+<rect x="990" y="395" width="190" height="80" rx="12" fill="#FFF2CC" stroke="#D6B656" stroke-width="1.3"/>
+<text x="1085.0" y="423.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Data API</text>
+<text x="1085.0" y="438.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(open-source PostgREST)</text>
+<text x="1085.0" y="453.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">REST + RPC calls</text>
+<path d="M1250,295 A140.0,10 0 0 1 1530,295 L1530,455 A140.0,10 0 0 1 1250,455 Z" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.5"/>
+<path d="M1250,295 A140.0,10 0 0 0 1530,295" fill="none" stroke="#6C8EBF" stroke-width="1.5"/>
+<text x="1390.0" y="346.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Amazon RDS for PostgreSQL</text>
+<text x="1390.0" y="361.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Multi-AZ · encrypted (KMS)</text>
+<text x="1390.0" y="376.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle"></text>
+<text x="1390.0" y="391.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">schema · Row Level Security ·</text>
+<text x="1390.0" y="406.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">business rules (join_task,</text>
+<text x="1390.0" y="421.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">review_report, hours …)</text>
+<text x="977.0" y="519.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="start">Same APIs the app uses today on Supabase →</text>
+<text x="977.0" y="533.5" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="start">almost no app code changes</text>
+<rect x="790" y="595" width="150" height="80" rx="12" fill="#FFF2CC" stroke="#D6B656" stroke-width="1.3"/>
+<text x="865.0" y="623.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Push sender</text>
+<text x="865.0" y="638.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">→ Expo Push →</text>
+<text x="865.0" y="653.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">APNs / FCM</text>
+<rect x="960" y="595" width="150" height="80" rx="12" fill="#FFF2CC" stroke="#D6B656" stroke-width="1.3"/>
+<text x="1035.0" y="623.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Scheduled jobs</text>
+<text x="1035.0" y="638.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">reminders, expire</text>
+<text x="1035.0" y="653.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">invitations</text>
+<rect x="1130" y="595" width="150" height="80" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1205.0" y="623.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Past-seva import</text>
+<text x="1205.0" y="638.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">validate CSV +</text>
+<text x="1205.0" y="653.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">load rows</text>
+<rect x="960" y="700" width="150" height="46" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="1035.0" y="726.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="middle">EventBridge Scheduler (hourly / nightly)</text>
+<path d="M1320,590 A80.0,10 0 0 1 1480,590 L1480,660 A80.0,10 0 0 1 1320,660 Z" fill="#F5F5F5" stroke="#666666" stroke-width="1.5"/>
+<path d="M1320,590 A80.0,10 0 0 0 1480,590" fill="none" stroke="#666666" stroke-width="1.5"/>
+<text x="1400.0" y="618.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">S3 buckets</text>
+<text x="1400.0" y="633.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">avatars · CSV imports ·</text>
+<text x="1400.0" y="648.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">exports</text>
+<rect x="1500" y="585" width="140" height="80" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="1570.0" y="613.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Amazon SES</text>
+<text x="1570.0" y="628.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">sign-up, reset,</text>
+<text x="1570.0" y="643.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">invite emails</text>
+<rect x="575" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="647.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Secrets Manager</text>
+<text x="647.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">DB + JWT secrets</text>
+<rect x="730" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="802.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">KMS</text>
+<text x="802.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">encryption keys</text>
+<rect x="885" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="957.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">CloudWatch</text>
+<text x="957.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">logs · alarms</text>
+<rect x="1040" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="1112.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">CloudTrail</text>
+<text x="1112.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">AWS audit</text>
+<rect x="1195" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="1267.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">AWS Backup</text>
+<text x="1267.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">daily + 35-day PITR</text>
+<rect x="1350" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="1422.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">IAM Identity</text>
+<text x="1422.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Center (admins)</text>
+<rect x="1505" y="840" width="145" height="65" rx="2" fill="#E1D5E7" stroke="#9673A6" stroke-width="1.3"/>
+<text x="1577.5" y="869.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">ECR</text>
+<text x="1577.5" y="883.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">container images</text>
+<rect x="45" y="680" width="200" height="50" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="145.0" y="708.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Google / Apple sign-in</text>
+<rect x="290" y="680" width="200" height="50" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="390.0" y="701.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">Expo Push service</text>
+<text x="390.0" y="716.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">→ APNs / FCM</text>
+<rect x="45" y="760" width="200" height="60" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="145.0" y="786.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">GitHub + GitHub Actions</text>
+<text x="145.0" y="801.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">CI/CD → ECR / ECS / S3</text>
+<rect x="290" y="760" width="200" height="60" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="390.0" y="786.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">EAS Build / Submit</text>
+<text x="390.0" y="801.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">(mobile builds)</text>
+<rect x="290" y="870" width="200" height="50" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="390.0" y="898.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="middle">App Store / Google Play</text>
+<path d="M225.0,170.0 L262.5,170.0 L262.5,200.0 L300.0,200.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M225.0,285.0 L262.5,285.0 L262.5,200.0 L300.0,200.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M225.0,285.0 L262.5,285.0 L262.5,335.0 L300.0,335.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M225.0,400.0 L262.5,400.0 L262.5,475.0 L300.0,475.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M225.0,515.0 L262.5,515.0 L262.5,475.0 L300.0,475.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M490.0,200.0 L530.0,200.0 L530.0,340.0 L570.0,340.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M490.0,335.0 L530.0,335.0 L530.0,340.0 L570.0,340.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M490.0,475.0 L530.0,475.0 L530.0,340.0 L570.0,340.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M650.0,210.0 L650.0,300.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M650.0,380.0 L650.0,460.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M730.0,340.0 L780.0,340.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M950.0,340.0 L970.0,340.0 L970.0,335.0 L990.0,335.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M950.0,340.0 L970.0,340.0 L970.0,435.0 L990.0,435.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1180.0,335.0 L1215.0,335.0 L1215.0,375.0 L1250.0,375.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1180.0,435.0 L1215.0,435.0 L1215.0,375.0 L1250.0,375.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1035.0,700.0 L1035.0,675.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M960.0,635.0 L940.0,635.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1205.0,595.0 L1205.0,530.0 L1390.0,530.0 L1390.0,465.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M390.0,820.0 L390.0,870.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="627.0" y="411.0" width="46" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="650.0" y="423.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">static</text>
+<rect x="738.0" y="331.0" width="34" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="755.0" y="343.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">/api</text>
+<rect x="1177.0" y="396.0" width="76" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1215.0" y="408.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">SQL as user</text>
+</svg>

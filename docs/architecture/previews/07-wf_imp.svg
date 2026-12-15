@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="760" viewBox="0 0 2000 760">
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555"/></marker><marker id="one" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M6,1 L6,13 M10,1 L10,13" stroke="#7A7A7A" stroke-width="1.4"/></marker><marker id="many" markerWidth="14" markerHeight="14" refX="1" refY="7" orient="auto"><path d="M13,7 L1,1 M13,7 L1,13 M13,7 L1,7" stroke="#7A7A7A" stroke-width="1.4" fill="none"/></marker></defs>
+<rect width="2000" height="760" fill="#FFFFFF"/>
+<text x="32.0" y="38.1" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="700">Workflow 5 — Bringing in past seva records</text>
+<text x="32.0" y="61.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="start">Old records (spreadsheets, earlier systems) are loaded once per centre, then volunteers see them in My Seva.</text>
+<rect x="30" y="90" width="1940" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="30" y="90" width="150" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="105.0" y="161.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Centre staff /</text>
+<text x="105.0" y="177.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">admin</text>
+<rect x="30" y="240" width="1940" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<rect x="30" y="240" width="150" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<text x="105.0" y="311.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Import service</text>
+<text x="105.0" y="327.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">(Lambda + S3)</text>
+<rect x="30" y="390" width="1940" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<rect x="30" y="390" width="150" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<text x="105.0" y="469.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Database</text>
+<rect x="30" y="540" width="1940" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="30" y="540" width="150" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="105.0" y="619.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Volunteer</text>
+<ellipse cx="277.5" cy="165.0" rx="70.0" ry="31.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="277.5" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Collect past records</text>
+<rect x="377.5" y="130.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="452.5" y="154.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Fill CSV template:</text>
+<text x="452.5" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">email, name, date,</text>
+<text x="452.5" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">seva, hours, centre</text>
+<rect x="552.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="627.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Upload to S3;</text>
+<text x="627.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">import batch created</text>
+<rect x="727.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="802.5" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Check rows: dates,</text>
+<text x="802.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">hours, centre codes,</text>
+<text x="802.5" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">duplicates</text>
+<polygon points="977.5,267.0 1052.5,315.0 977.5,363.0 902.5,315.0" fill="#D5E8D4" stroke="#82B366" stroke-width="1.5"/>
+<text x="977.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Rows valid?</text>
+<rect x="902.5" y="130.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="977.5" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Download error</text>
+<text x="977.5" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">report, fix, re-upload</text>
+<polygon points="1152.5,267.0 1227.5,315.0 1152.5,363.0 1077.5,315.0" fill="#D5E8D4" stroke="#82B366" stroke-width="1.5"/>
+<text x="1152.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Email matches</text>
+<text x="1152.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">a profile?</text>
+<rect x="1252.5" y="430.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1327.5" y="461.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Insert seva_history</text>
+<text x="1327.5" y="475.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">(source = import)</text>
+<rect x="1077.5" y="430.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1152.5" y="461.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Placeholder record</text>
+<text x="1152.5" y="475.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">kept by email</text>
+<rect x="1077.5" y="580.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1152.5" y="611.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Gets email: &quot;claim</text>
+<text x="1152.5" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">your seva history&quot;</text>
+<rect x="1252.5" y="580.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1327.5" y="611.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Signs up with that</text>
+<text x="1327.5" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">email → linked</text>
+<ellipse cx="1502.5" cy="615.0" rx="70.0" ry="31.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="1502.5" y="604.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Past seva shows in</text>
+<text x="1502.5" y="618.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">My Seva &amp; Volunteer</text>
+<text x="1502.5" y="632.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">360</text>
+<path d="M347.5,165.0 L377.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M527.5,165.0 L540.0,165.0 L540.0,315.0 L552.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M702.5,315.0 L727.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M877.5,315.0 L902.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M977.5,267.0 L977.5,200.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1052.5,315.0 L1077.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1227.5,315.0 L1240.0,315.0 L1240.0,465.0 L1252.5,465.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1152.5,363.0 L1152.5,430.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1152.5,500.0 L1152.5,580.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1227.5,615.0 L1252.5,615.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1327.5,580.0 L1327.5,500.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1402.5,465.0 L1417.5,465.0 L1417.5,615.0 L1432.5,615.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M977.5,130.0 L977.5,108.0 L627.5,108.0 L627.5,280.0" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="966.5" y="224.5" width="22" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="977.5" y="236.8" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">no</text>
+<rect x="1051.0" y="306.0" width="28" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1065.0" y="318.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">yes</text>
+<rect x="1226.0" y="381.0" width="28" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1240.0" y="393.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">yes</text>
+<rect x="1141.5" y="387.5" width="22" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1152.5" y="399.8" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">no</text>
+<rect x="770.5" y="99.0" width="64" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="802.5" y="111.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">re-upload</text>
+</svg>

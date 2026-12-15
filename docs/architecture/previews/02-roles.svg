@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1026" viewBox="0 0 1300 1026">
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555"/></marker><marker id="one" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M6,1 L6,13 M10,1 L10,13" stroke="#7A7A7A" stroke-width="1.4"/></marker><marker id="many" markerWidth="14" markerHeight="14" refX="1" refY="7" orient="auto"><path d="M13,7 L1,1 M13,7 L1,13 M13,7 L1,7" stroke="#7A7A7A" stroke-width="1.4" fill="none"/></marker></defs>
+<rect width="1300" height="1026" fill="#FFFFFF"/>
+<text x="32.0" y="38.1" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="700">Who can do what</text>
+<text x="32.0" y="61.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="start">A person has one person type (volunteer / teacher) and can also hold roles: organizer in an org, coordinator for a geo area, platform admin.</text>
+<rect x="30" y="100" width="430" height="46" rx="2" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1.3"/>
+<text x="245.0" y="127.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="700">Module / action</text>
+<rect x="460" y="100" width="160" height="46" rx="2" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1.3"/>
+<text x="540.0" y="126.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">Volunteer</text>
+<rect x="620" y="100" width="160" height="46" rx="2" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1.3"/>
+<text x="700.0" y="126.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">Teacher</text>
+<rect x="780" y="100" width="160" height="46" rx="2" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1.3"/>
+<text x="860.0" y="119.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">Organizer</text>
+<text x="860.0" y="134.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">(org member)</text>
+<rect x="940" y="100" width="160" height="46" rx="2" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1.3"/>
+<text x="1020.0" y="119.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">Coordinator</text>
+<text x="1020.0" y="134.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">(geo-scoped)</text>
+<rect x="1100" y="100" width="160" height="46" rx="2" fill="#1B2A4A" stroke="#1B2A4A" stroke-width="1.3"/>
+<text x="1180.0" y="119.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">Platform</text>
+<text x="1180.0" y="134.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="700">admin</text>
+<rect x="30" y="146" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="172.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Sign up, onboarding, profile (Volunteer 360)</text>
+<rect x="460" y="146" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="540.0" y="173.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="620" y="146" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="700.0" y="173.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="780" y="146" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="173.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="146" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="173.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="146" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="173.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="192" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="218.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Discover &amp; join seva (capacity-safe)</text>
+<rect x="460" y="192" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="540.0" y="219.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="620" y="192" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="700.0" y="219.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="780" y="192" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="219.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="192" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="219.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="192" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="219.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="238" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="264.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Report progress, My Seva, verified hours</text>
+<rect x="460" y="238" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="540.0" y="265.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="620" y="238" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="700.0" y="265.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="780" y="238" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="265.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="238" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="265.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="238" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="265.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="284" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="310.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">See own past seva records</text>
+<rect x="460" y="284" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="540.0" y="311.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="620" y="284" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="700.0" y="311.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="780" y="284" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="311.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="284" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="311.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="284" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="311.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="330" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="356.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Lead a team / teacher session</text>
+<rect x="460" y="330" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="330" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="700.0" y="357.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="780" y="330" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="357.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="330" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="330" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="357.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="376" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="402.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Create events, tasks &amp; teams (own org)</text>
+<rect x="460" y="376" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="376" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="376" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="403.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="376" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="376" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="403.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="422" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="448.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Private events, invitations, access requests</text>
+<rect x="460" y="422" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="422" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="422" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="449.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="422" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="422" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="449.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="468" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="494.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Review reports, mark served, complete event</text>
+<rect x="460" y="468" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="468" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="468" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="495.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="468" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="468" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="495.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="514" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="540.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Find &amp; match volunteers (match score)</text>
+<rect x="460" y="514" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="514" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="514" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="860.0" y="541.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="940" y="514" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="541.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="514" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="541.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="560" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="586.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Network dashboard, regions, impact (own scope)</text>
+<rect x="460" y="560" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="560" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="560" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="940" y="560" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="587.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="560" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="587.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="606" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="632.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Alerts &amp; data health (own scope)</text>
+<rect x="460" y="606" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="606" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="606" width="160" height="46" rx="2" fill="#FFF2CC" stroke="#D6B656" stroke-width="1.3"/>
+<text x="860.0" y="632.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">partly</text>
+<rect x="940" y="606" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="633.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="606" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="633.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="652" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="678.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Import past seva records (CSV)</text>
+<rect x="460" y="652" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="652" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="652" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="940" y="652" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1020.0" y="679.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="1100" y="652" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="679.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="698" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="724.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Approve / suspend organizations</text>
+<rect x="460" y="698" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="698" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="698" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="940" y="698" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="698" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="725.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="744" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="770.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Manage geo hierarchy &amp; coordinator scopes</text>
+<rect x="460" y="744" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="744" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="744" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="940" y="744" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="744" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="771.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<rect x="30" y="790" width="430" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="40.0" y="816.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Block users, audit log, demo mode</text>
+<rect x="460" y="790" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="620" y="790" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="780" y="790" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="940" y="790" width="160" height="46" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="1100" y="790" width="160" height="46" rx="2" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1180.0" y="817.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1A1A1A" text-anchor="middle">✔</text>
+<text x="32.0" y="889.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Teacher: same app as a volunteer, plus can lead teams and teacher sessions and be named centre lead. &quot;partly&quot; = alerts for their own events only.</text>
+<text x="32.0" y="904.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Coordinator scope: a coordinator for Ontario sees all Ontario regions and centres; a centre lead sees only that centre (enforced in the database by RLS).</text>
+<text x="32.0" y="919.9" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1A1A1A" text-anchor="start">Organizer covers both Art of Living centres and approved outside (partner) organizations.</text>
+</svg>

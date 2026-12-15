@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="620" viewBox="0 0 1650 620">
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555"/></marker><marker id="one" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M6,1 L6,13 M10,1 L10,13" stroke="#7A7A7A" stroke-width="1.4"/></marker><marker id="many" markerWidth="14" markerHeight="14" refX="1" refY="7" orient="auto"><path d="M13,7 L1,1 M13,7 L1,13 M13,7 L1,7" stroke="#7A7A7A" stroke-width="1.4" fill="none"/></marker></defs>
+<rect width="1650" height="620" fill="#FFFFFF"/>
+<text x="32.0" y="38.1" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="700">Workflow 4 — Coordinator: see the network, act on gaps (SevaConnect screens on real data)</text>
+<text x="32.0" y="61.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="start">Each coordinator only sees data inside their geo scope (national, province, region or centre).</text>
+<rect x="30" y="90" width="1590" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="30" y="90" width="150" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="105.0" y="161.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Coordinator /</text>
+<text x="105.0" y="177.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">centre lead</text>
+<rect x="30" y="240" width="1590" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<rect x="30" y="240" width="150" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<text x="105.0" y="311.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Network</text>
+<text x="105.0" y="327.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">console</text>
+<rect x="30" y="390" width="1590" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<rect x="30" y="390" width="150" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<text x="105.0" y="469.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">System</text>
+<ellipse cx="277.5" cy="165.0" rx="70.0" ry="31.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="277.5" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Signs in</text>
+<rect x="202.5" y="430.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="277.5" y="454.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Loads geo scope;</text>
+<text x="277.5" y="468.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">RLS limits rows</text>
+<text x="277.5" y="482.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">to that scope</text>
+<rect x="377.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="452.5" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Dashboard: volunteers,</text>
+<text x="452.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">teachers, events,</text>
+<text x="452.5" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">hours, coverage</text>
+<rect x="552.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="627.5" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Alerts: short teams,</text>
+<text x="627.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">missing profile data,</text>
+<text x="627.5" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">no centre lead</text>
+<rect x="727.5" y="130.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="802.5" y="154.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Acts on a gap:</text>
+<text x="802.5" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">assign lead, nudge</text>
+<text x="802.5" y="182.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">profiles, staff a team</text>
+<rect x="727.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="802.5" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Directory, Volunteer</text>
+<text x="802.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">360 &amp; match score:</text>
+<text x="802.5" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">skill, language, seva</text>
+<rect x="902.5" y="430.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="977.5" y="461.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Invites &amp; notifications</text>
+<text x="977.5" y="475.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">sent, changes audited</text>
+<rect x="1077.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="1152.5" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Regions &amp; impact:</text>
+<text x="1152.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">coverage, hours,</text>
+<text x="1152.5" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">data health</text>
+<ellipse cx="1327.5" cy="165.0" rx="70.0" ry="31.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="1327.5" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Export / present</text>
+<text x="1327.5" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">report</text>
+<path d="M277.5,196.0 L277.5,430.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M352.5,465.0 L365.0,465.0 L365.0,315.0 L377.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M527.5,315.0 L552.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M702.5,315.0 L715.0,315.0 L715.0,165.0 L727.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M802.5,200.0 L802.5,280.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M877.5,315.0 L890.0,315.0 L890.0,465.0 L902.5,465.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1052.5,465.0 L1065.0,465.0 L1065.0,315.0 L1077.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1227.5,315.0 L1242.5,315.0 L1242.5,165.0 L1257.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="764.5" y="231.0" width="76" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="802.5" y="243.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">find people</text>
+<rect x="867.0" y="381.0" width="46" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="890.0" y="393.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">invite</text>
+</svg>

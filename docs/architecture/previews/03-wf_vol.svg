@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="760" viewBox="0 0 2300 760">
+<defs><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#555"/></marker><marker id="one" markerWidth="14" markerHeight="14" refX="13" refY="7" orient="auto"><path d="M6,1 L6,13 M10,1 L10,13" stroke="#7A7A7A" stroke-width="1.4"/></marker><marker id="many" markerWidth="14" markerHeight="14" refX="1" refY="7" orient="auto"><path d="M13,7 L1,1 M13,7 L1,13 M13,7 L1,7" stroke="#7A7A7A" stroke-width="1.4" fill="none"/></marker></defs>
+<rect width="2300" height="760" fill="#FFFFFF"/>
+<text x="32.0" y="38.1" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="700">Workflow 1 — Volunteer: sign up → join seva → verified hours</text>
+<text x="32.0" y="61.2" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="start">Green = new step from SevaConnect. Blue = exists in SevaSetu today.</text>
+<rect x="30" y="90" width="2240" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="30" y="90" width="150" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="105.0" y="161.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Volunteer /</text>
+<text x="105.0" y="177.3" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">teacher</text>
+<rect x="30" y="240" width="2240" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<rect x="30" y="240" width="150" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<text x="105.0" y="311.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">App</text>
+<text x="105.0" y="327.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">(mobile / web)</text>
+<rect x="30" y="390" width="2240" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<rect x="30" y="390" width="150" height="150" rx="2" fill="#FFFFFF" stroke="#999999" stroke-width="1.3"/>
+<text x="105.0" y="461.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">Organizer /</text>
+<text x="105.0" y="477.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">team lead</text>
+<rect x="30" y="540" width="2240" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<rect x="30" y="540" width="150" height="150" rx="2" fill="#F5F5F5" stroke="#666666" stroke-width="1.3"/>
+<text x="105.0" y="611.1" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">System</text>
+<text x="105.0" y="627.4" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="700">(database + jobs)</text>
+<ellipse cx="277.5" cy="165.0" rx="70.0" ry="31.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="277.5" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Opens app or</text>
+<text x="277.5" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">website</text>
+<rect x="377.5" y="280.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="452.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Sign up</text>
+<text x="452.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">email · Google · Apple</text>
+<rect x="552.5" y="270.0" width="150" height="90" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="627.5" y="297.9" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Onboarding: home centre,</text>
+<text x="627.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">person type, languages,</text>
+<text x="627.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">seva categories, skills,</text>
+<text x="627.5" y="339.2" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">availability</text>
+<rect x="552.5" y="130.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="627.5" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Optional: LinkedIn</text>
+<text x="627.5" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">+ matching consent</text>
+<rect x="727.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="802.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Discover: nearby, by</text>
+<text x="802.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">category, match score</text>
+<rect x="902.5" y="130.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="977.5" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Picks a seva</text>
+<polygon points="977.5,567.0 1052.5,615.0 977.5,663.0 902.5,615.0" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.5"/>
+<text x="977.5" y="604.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Allowed?</text>
+<text x="977.5" y="618.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">private access ·</text>
+<text x="977.5" y="632.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">required courses</text>
+<rect x="727.5" y="430.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="802.5" y="461.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Approves or declines</text>
+<text x="802.5" y="475.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">access request</text>
+<polygon points="1152.5,567.0 1227.5,615.0 1152.5,663.0 1077.5,615.0" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.5"/>
+<text x="1152.5" y="604.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Capacity left?</text>
+<text x="1152.5" y="618.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">(row lock, no</text>
+<text x="1152.5" y="632.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">overbooking)</text>
+<rect x="1077.5" y="280.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="1152.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Shows what is</text>
+<text x="1152.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">still available</text>
+<rect x="1252.5" y="580.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="1327.5" y="611.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Assignment saved,</text>
+<text x="1327.5" y="625.5" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">reminder scheduled</text>
+<rect x="1252.5" y="280.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="1327.5" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Joined ✓</text>
+<text x="1327.5" y="318.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">add to calendar,</text>
+<text x="1327.5" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">push reminder</text>
+<rect x="1427.5" y="130.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="1502.5" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Serves on the day</text>
+<rect x="1602.5" y="130.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="1677.5" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Reports progress</text>
+<text x="1677.5" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">(quantity / note)</text>
+<polygon points="1677.5,417.0 1752.5,465.0 1677.5,513.0 1602.5,465.0" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.5"/>
+<text x="1677.5" y="454.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Review report</text>
+<text x="1677.5" y="468.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">approve · adjust ·</text>
+<text x="1677.5" y="482.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">reject (reason)</text>
+<rect x="1777.5" y="580.0" width="150" height="70" rx="12" fill="#DAE8FC" stroke="#6C8EBF" stroke-width="1.3"/>
+<text x="1852.5" y="604.8" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Verified totals &amp;</text>
+<text x="1852.5" y="618.6" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">hours updated,</text>
+<text x="1852.5" y="632.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">history kept</text>
+<rect x="1952.5" y="280.0" width="150" height="70" rx="12" fill="#D5E8D4" stroke="#82B366" stroke-width="1.3"/>
+<text x="2027.5" y="311.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">My Seva: verified</text>
+<text x="2027.5" y="325.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">hours + past seva</text>
+<ellipse cx="2202.5" cy="165.0" rx="70.0" ry="31.0" fill="#FFFFFF" stroke="#999999" stroke-width="1.5"/>
+<text x="2202.5" y="161.7" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">Volunteer 360</text>
+<text x="2202.5" y="175.4" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1A1A1A" text-anchor="middle">up to date</text>
+<path d="M347.5,165.0 L362.5,165.0 L362.5,315.0 L377.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M527.5,315.0 L552.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M702.5,315.0 L727.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M877.5,315.0 L890.0,315.0 L890.0,165.0 L902.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M977.5,200.0 L977.5,567.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1052.5,615.0 L1077.5,615.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M902.5,615.0 L890.0,615.0 L890.0,465.0 L877.5,465.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1227.5,615.0 L1252.5,615.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1152.5,567.0 L1152.5,350.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1327.5,580.0 L1327.5,350.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1402.5,315.0 L1415.0,315.0 L1415.0,165.0 L1427.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1577.5,165.0 L1602.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1677.5,200.0 L1677.5,417.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1752.5,465.0 L1765.0,465.0 L1765.0,615.0 L1777.5,615.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M1927.5,615.0 L1940.0,615.0 L1940.0,315.0 L1952.5,315.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M2102.5,315.0 L2117.5,315.0 L2117.5,165.0 L2132.5,165.0" fill="none" stroke="#555" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M627.5,200.0 L627.5,270.0" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<path d="M877.5,465.0 L890.0,465.0 L890.0,165.0 L902.5,165.0" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<path d="M1077.5,315.0 L1065.0,315.0 L1065.0,165.0 L1052.5,165.0" fill="none" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<rect x="1051.0" y="606.0" width="28" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1065.0" y="618.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">yes</text>
+<rect x="849.0" y="531.0" width="82" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="890.0" y="543.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">no → request</text>
+<rect x="1226.0" y="606.0" width="28" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1240.0" y="618.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">yes</text>
+<rect x="1141.5" y="449.5" width="22" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="1152.5" y="461.8" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">no</text>
+<rect x="861.0" y="306.0" width="58" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="890.0" y="318.2" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">approved</text>
+<rect x="1027.0" y="224.0" width="76" height="32" fill="#FFFFFF" opacity="0.92"/>
+<text x="1065.0" y="237.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">pick less /</text>
+<text x="1065.0" y="249.5" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#333" text-anchor="middle">another</text>
+</svg>
